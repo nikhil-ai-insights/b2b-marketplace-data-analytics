@@ -1,0 +1,9 @@
+cohort_quarter,cohort_size,q_plus_1_retention_pct,q_plus_1_observable,q_plus_2_retention_pct,q_plus_2_observable,q_plus_3_retention_pct,q_plus_3_observable,q_plus_4_retention_pct,q_plus_4_observable
+2023Q1,61,26.23,True,32.79,True,34.43,True,29.51,True
+2023Q2,50,34.0,True,34.0,True,28.0,True,28.0,True
+2023Q3,23,26.09,True,34.78,True,26.09,True,30.43,True
+2023Q4,17,17.65,True,47.06,True,35.29,True,47.06,True
+2024Q1,13,30.77,True,38.46,True,23.08,True,,False
+2024Q2,9,11.11,True,22.22,True,,False,,False
+2024Q3,8,50.0,True,,False,,False,,False
+2024Q4,6,,False,,False,,False,,False

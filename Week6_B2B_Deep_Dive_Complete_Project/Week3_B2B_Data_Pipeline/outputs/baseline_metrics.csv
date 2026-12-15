@@ -1,0 +1,35 @@
+domain,metric,value,unit,definition
+customers,customer_profiles,200,records,Number of customer profile rows.
+customers,churned_customers,6,customers,Count where Churned = 1.
+customers,customer_churn_rate,3.0,%,Churned profiles divided by all profiles.
+customers,churn_label_positive_share,3.0,%,Positive-label prevalence; only six positive examples are present.
+customers,total_customer_reported_orders,2307,orders,Sum of Total_Orders in customer profile data.
+customers,customer_reported_revenue_total,4992621.0,INR,Sum of Total_Revenue in customer profile data.
+customers,average_customer_reported_revenue,24963.105,INR/customer,Mean Total_Revenue per customer profile.
+customers,purchase_date_sequence_violations,42,records,Last purchase date is earlier than first purchase date or one of the dates is unparseable.
+products,catalogue_products,50,products,Number of product catalogue rows.
+products,average_product_gross_margin,58.62039531634925,%,Unweighted mean of (MRP - COGS) / MRP across products; not sales-weighted.
+products,total_stock_units,13857,units,Sum of Stock_Units across catalogue.
+products,total_average_monthly_sales,5276,units/month,Sum of Avg_Monthly_Sales across catalogue.
+products,aggregate_inventory_months_cover,2.6264215314632295,months,Total stock units divided by total average monthly sales.
+products,average_product_inventory_months_cover,6.033413250149107,months,Unweighted mean of product-level stock / average monthly sales.
+orders,b2b_order_records,600,orders,Number of B2B order rows.
+orders,unique_buyers,187,buyers,Distinct buyer_id values.
+orders,unique_sellers,80,sellers,Distinct seller_id values.
+orders,total_order_value,3968829214.2,INR,Sum of total_value_inr.
+orders,average_order_value,6614715.357,INR/order,Mean total_value_inr per order.
+orders,median_order_value,4817483.050000001,INR/order,Median total_value_inr per order.
+orders,on_time_delivery_rate,77.5,%,Orders marked on_time_delivery = 1 divided by all orders.
+orders,repeat_buyer_order_share,37.833333333333336,%,Orders marked repeat_buyer = 1 divided by all orders.
+orders,average_delivery_days,23.493333333333332,days,Mean delivery_days per order.
+orders,weighted_return_quantity_rate,1.010026042529505,%,Total returned quantity divided by total ordered quantity.
+orders,orders_with_any_return_share,98.5,%,Orders with return_qty > 0 divided by all orders.
+orders,return_quantity_exceeds_order_quantity,2,orders,Rows where return_qty is greater than quantity_units.
+orders,order_date_start,2023-01-02,date,Earliest parsed order date.
+orders,order_date_end,2024-12-31,date,Latest parsed order date.
+orders,unique_order_dates,396,dates,Number of distinct calendar dates with orders.
+lead_scoring_readiness,lead_level_rows_available,0,records,"No lead-level dataset was supplied; available data are customer profiles, product catalogue, and orders."
+lead_scoring_readiness,required_lead_predictor_fields_available,0,of 5 fields,"Industry, company size, enquiry type, response time, and RFQ count are not present as lead-level fields."
+lead_scoring_readiness,lead_conversion_target_available,No,yes/no,No verified lead-conversion outcome label is present.
+lead_scoring_readiness,lead_model_auc,Not calculable,AUC,Cannot train/test a lead conversion classifier without lead rows and conversion labels.
+lead_scoring_readiness,lead_false_positive_rate_at_score_60,Not calculable,%,Cannot evaluate a lead-score threshold without a valid lead model and labelled test set.

@@ -1,0 +1,19 @@
+dataset,check,issue_count,status,detail
+customers,row_count,200,INFO,200 source rows.
+customers,missing_cells,0,PASS,Total missing cells across all columns.
+customers,duplicate_rows,0,PASS,Fully duplicated rows.
+customers,duplicate_Customer_ID,0,PASS,Duplicate values in key candidate Customer_ID.
+products,row_count,50,INFO,50 source rows.
+products,missing_cells,0,PASS,Total missing cells across all columns.
+products,duplicate_rows,0,PASS,Fully duplicated rows.
+products,duplicate_Product_ID,0,PASS,Duplicate values in key candidate Product_ID.
+orders,row_count,600,INFO,600 source rows.
+orders,missing_cells,0,PASS,Total missing cells across all columns.
+orders,duplicate_rows,0,PASS,Fully duplicated rows.
+orders,duplicate_order_id,0,PASS,Duplicate values in key candidate order_id.
+customers,invalid_purchase_date_sequence,42,REVIEW,Last_Purchase_Date precedes First_Purchase_Date (42 records). Preserve and investigate; do not silently rewrite.
+customers,positive_churn_labels,6,REVIEW,Only six positive churn labels (3%); severe class imbalance for any churn model.
+orders,return_quantity_exceeds_order_quantity,2,REVIEW,Two orders have return_qty greater than quantity_units.
+customer_order_join,matching_customer_buyer_ids,0,BLOCKED,Customer_ID and buyer_id use different identifier formats and have no shared IDs; no supported join key.
+product_order_join,product_key_present_in_orders,0,BLOCKED,No product ID/key is present in the B2B orders data; catalogue cannot be linked to orders at product level.
+orders,date_coverage,0,INFO,"Order history spans 2023-01-02 to 2024-12-31 (nearly two calendar years, not a 12-month lead history)."

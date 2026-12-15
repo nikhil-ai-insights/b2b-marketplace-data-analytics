@@ -1,0 +1,32 @@
+{
+  "pipeline_version": "1.0.0",
+  "generated_utc": "2026-12-15T06:24:12.848742+00:00",
+  "inputs": {
+    "da_customer_profiles.csv": {
+      "sha256": "e195c851851d548a375da8a164ecfe20568af07f5abd4dce319d36b6315103ad",
+      "rows": 200,
+      "columns": 10
+    },
+    "da_product_catalogue.csv": {
+      "sha256": "6f22a897c612d1cd991718b364f8818e7ce439851ed8d22b5025476e75c1d1b6",
+      "rows": 50,
+      "columns": 7
+    },
+    "da_b2b_orders.csv": {
+      "sha256": "1c63c24f70bd58ead0cb946589bc92983b2f53d23b177e3e6c5ebd1439966ca7",
+      "rows": 600,
+      "columns": 13
+    }
+  },
+  "outputs": [
+    "data/processed/customers_processed.csv",
+    "data/processed/products_processed.csv",
+    "data/processed/orders_processed.csv",
+    "outputs/baseline_metrics.csv",
+    "outputs/data_quality_report.csv",
+    "outputs/monthly_order_metrics.csv",
+    "outputs/category_order_metrics.csv",
+    "outputs/analytics.db"
+  ],
+  "note": "No lead scoring model is trained: lead-level predictor fields and conversion labels are absent."
+}

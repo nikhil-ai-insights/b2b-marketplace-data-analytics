@@ -1,0 +1,5 @@
+metric,value,note
+customer_profiles,200,Separate customer profile extract; not joinable to B2B buyer_id.
+churned_labels,6,Only 6 positives (3.0%); highly imbalanced.
+churn_positive_labels_with_date_anomaly,2,2 of 6 positive labels also have last purchase before first purchase.
+purchase_date_order_anomalies,42,42 records require source-system correction or business explanation.

@@ -1,0 +1,30 @@
+metric,value,unit,definition
+B2B orders,600,orders,Order extract row count
+Unique B2B buyers,187,buyers,Distinct buyer_id values
+Unique sellers,80,sellers,Distinct seller_id values
+Order history start,2023-01-02,date,Earliest order date
+Order history end,2024-12-31,date,Latest order date
+Total B2B GMV,3968829214.2,INR,Sum of total_value_inr
+Average order value,6614715.357,INR,Mean order value
+Median order value,4817483.050000001,INR,Median order value
+On-time delivery rate,77.5,%,Share with on_time_delivery = 1
+On-time rate Wilson CI lower,73.98981372281736,%,95% Wilson interval lower bound
+On-time rate Wilson CI upper,80.6602927214291,%,95% Wilson interval upper bound
+Average delivery days,23.493333333333332,days,Mean delivery_days
+Weighted return unit rate,1.010026042529505,%,Sum return_qty / sum quantity_units
+RFM as-of date,2025-01-01,date,Day after latest observed B2B order
+Product count,50,products,Product catalogue row count
+Mean product gross margin,58.62039531634925,%,Simple arithmetic mean of product-level (MRP - COGS) / MRP across 50 SKUs; no unit-sales weighting available
+Aggregate stock cover,2.6264215314632295,months,Total stock units / total average monthly sales units
+Customer profile churn rate,3.0,%,Only 6 positive labels among 200 profile records
+Customer purchase-date anomalies,42,records,Last purchase date precedes first purchase date
+Positive churn labels with date anomaly,2,records,2 of 6 churn positives coincide with chronology issue
+top 10 buyer revenue share pct,13.534266909448615,%,Share of total B2B order value contributed by top buyers by cumulative monetary value
+top 20 buyer revenue share pct,24.6483790710855,%,Share of total B2B order value contributed by top buyers by cumulative monetary value
+top 30 buyer revenue share pct,34.028056017074654,%,Share of total B2B order value contributed by top buyers by cumulative monetary value
+2023 GMV,2094659617.59,INR,Annual total order value
+2023 on-time delivery rate,74.91961414790997,%,Annual share of orders on time
+2023 orders,311,orders,Annual order count
+2024 GMV,1874169596.61,INR,Annual total order value
+2024 on-time delivery rate,80.27681660899654,%,Annual share of orders on time
+2024 orders,289,orders,Annual order count

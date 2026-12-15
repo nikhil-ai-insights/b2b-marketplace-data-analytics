@@ -1,0 +1,18 @@
+dataset,check,value,status,definition
+customer_profiles,records,200,informational,Customer profile row count
+product_catalogue,records,50,informational,Product catalogue row count
+b2b_orders,records,600,informational,B2B order row count
+customer_profiles,missing_cells,0,pass,Missing values across all customer columns
+product_catalogue,missing_cells,0,pass,Missing values across all product columns
+b2b_orders,missing_cells,0,pass,Missing values across all order columns
+customer_profiles,duplicate_rows,0,pass,Fully duplicated customer rows
+product_catalogue,duplicate_rows,0,pass,Fully duplicated product rows
+b2b_orders,duplicate_rows,0,pass,Fully duplicated order rows
+customer_profiles,purchase_date_order_anomalies,42,review,Last purchase date is earlier than first purchase date
+b2b_orders,return_qty_gt_order_qty,2,review,Returned quantity exceeds ordered quantity
+b2b_orders,total_value_mismatches,0,pass,total_value_inr versus quantity_units × unit_price_inr (1 paise tolerance)
+b2b_orders,duplicate_order_ids,0,pass,Duplicate order IDs
+b2b_orders,unique_buyers,187,informational,Distinct buyer IDs in B2B order data
+b2b_orders,unique_sellers,80,informational,Distinct seller IDs in B2B order data
+customer_profiles,churn_positive_labels,6,review,Only six positive churn labels; avoid predictive claims
+customer_profiles,positive_churn_rows_with_date_anomaly,2,review,Positive churn labels coinciding with chronology anomaly

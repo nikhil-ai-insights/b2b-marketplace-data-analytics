@@ -1,0 +1,5 @@
+quarter_after_acquisition,eligible_cohorts,buyers_in_eligible_cohorts,active_buyers_in_followup_quarter,pooled_repeat_activity_rate_pct,definition
+1,7,181,51,28.176795580110497,Share of cohort buyers placing at least one order in the exact follow-up quarter; reactivation is counted; later cohorts excluded until observable.
+2,6,173,60,34.68208092485549,Share of cohort buyers placing at least one order in the exact follow-up quarter; reactivation is counted; later cohorts excluded until observable.
+3,5,164,50,30.48780487804878,Share of cohort buyers placing at least one order in the exact follow-up quarter; reactivation is counted; later cohorts excluded until observable.
+4,4,151,47,31.125827814569536,Share of cohort buyers placing at least one order in the exact follow-up quarter; reactivation is counted; later cohorts excluded until observable.

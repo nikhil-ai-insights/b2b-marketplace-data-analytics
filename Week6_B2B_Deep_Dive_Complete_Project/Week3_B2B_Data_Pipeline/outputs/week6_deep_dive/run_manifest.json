@@ -1,0 +1,51 @@
+{
+  "analysis": "Week 6 B2B marketplace deep-dive",
+  "analysis_version": "1.0.0",
+  "as_of_date_for_rfm": "2025-01-01",
+  "source_files": {
+    "da_customer_profiles.csv": {
+      "sha256": "e195c851851d548a375da8a164ecfe20568af07f5abd4dce319d36b6315103ad",
+      "bytes": 12079
+    },
+    "da_product_catalogue.csv": {
+      "sha256": "6f22a897c612d1cd991718b364f8818e7ce439851ed8d22b5025476e75c1d1b6",
+      "bytes": 2044
+    },
+    "da_b2b_orders.csv": {
+      "sha256": "1c63c24f70bd58ead0cb946589bc92983b2f53d23b177e3e6c5ebd1439966ca7",
+      "bytes": 57521
+    }
+  },
+  "row_counts": {
+    "customer_profiles": 200,
+    "product_catalogue": 50,
+    "b2b_orders": 600
+  },
+  "created_outputs": [
+    "buyer_rfm_segments.csv",
+    "rfm_segment_summary.csv",
+    "quarterly_cohort_active_buyers.csv",
+    "quarterly_cohort_retention_rates.csv",
+    "quarterly_cohort_summary.csv",
+    "pooled_quarterly_retention.csv",
+    "category_performance.csv",
+    "payment_terms_performance.csv",
+    "monthly_performance.csv",
+    "annual_performance.csv",
+    "product_inventory_segmentation.csv",
+    "product_category_inventory_summary.csv",
+    "statistical_tests.csv",
+    "customer_profile_channel_summary.csv",
+    "customer_profile_diagnostics.csv",
+    "data_quality_checks.csv",
+    "deep_dive_kpis.csv",
+    "week6_deep_dive.db"
+  ],
+  "limitations": [
+    "Customer_ID and buyer_id use different identifier systems; no customer-to-order join is made.",
+    "Orders have no Product_ID; product catalogue is analysed separately.",
+    "No lead-level industry, company size, enquiry type, response time, RFQ count, or conversion target was supplied.",
+    "Customer churn has only six positive labels and 42 purchase-date chronology anomalies; no churn model is trained.",
+    "Quarterly cohort retention measures activity in the exact follow-up quarter and includes reactivation."
+  ]
+}
